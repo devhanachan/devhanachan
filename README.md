@@ -3,7 +3,7 @@
   <div>
     <div>
       <img align="left" width="356" height="500" src="https://github.com/user-attachments/assets/a190cb4c-57c1-48dc-9580-a5b9823e35cf"/>
-      <h3>💝  Nice to meet you~✰ It's Asahina</h3>
+      <h3>💝  Nice to meet you~✰ It's Hana</h3>
       <p>⛩️ a student ♡</p>
       <p>✨ Enjoy reading, watching movies, listen to music, manymore~</p>
     </div>
